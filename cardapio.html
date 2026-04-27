@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="pt-br" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cardápio — Criador Lanches</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Nunito:wght@400;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Fix: alinha o botão sempre na base do card */
+    .menu-card {
+      display: flex;
+      flex-direction: column;
+    }
+    .menu-info {
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .menu-info p {
+      flex: 1;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-brand">
+      <span class="brand-icon">🍔</span>
+      <span class="brand-name">Criador Lanches</span>
+    </div>
+
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Início</a></li>
+      <li><a href="cardapio.html" class="active">Cardápio</a></li>
+      <li><a href="https://github.com/CarlosG2004" target="_blank">Sobre mim</a></li>
+    </ul>
+
+    <div class="nav-right">
+      <!-- Botão Carrinho -->
+      <button class="cart-nav-btn" id="cartNavBtn" title="Meu carrinho" aria-label="Abrir carrinho">
+        🛒
+        <span class="cart-badge" id="cartBadge">0</span>
+      </button>
+
+      <button class="theme-toggle" id="themeToggle" title="Alternar tema">
+        <span class="theme-icon">🌙</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- CARDÁPIO HERO -->
+  <section class="cardapio-hero">
+    <h1 class="hero-title">Nosso <span class="highlight">Cardápio</span></h1>
+    <p>Tudo feito com capricho pra você!</p>
+
+    <!-- FILTROS -->
+    <div class="filter-tabs">
+      <button class="filter-btn active" data-filter="all">Todos</button>
+      <button class="filter-btn" data-filter="lanches">🍔 Lanches</button>
+      <button class="filter-btn" data-filter="bebidas">🥤 Bebidas</button>
+    </div>
+  </section>
+
+  <!-- CARDÁPIO GRID -->
+  <section class="section">
+    <div class="container">
+      <div class="menu-grid" id="menuGrid">
+
+        <!-- LANCHES -->
+        <div class="menu-card" data-category="lanches"
+             data-name="Xis de Carne"
+             data-price="22.00"
+             data-emoji="🍔">
+          <div class="menu-img-wrap">
+            <img src="./img/xis.jpg" alt="Xis">
+            <span class="menu-badge">🔥 Mais Pedido</span>
+          </div>
+          <div class="menu-info">
+            <h3>Xis de Carne</h3>
+            <p>Prensado na chapa, recheio caprichado com carne, queijo, alface, tomate e maionese especial.</p>
+            <div class="menu-footer">
+              <span class="price">R$ 22,00</span>
+              <button class="btn-add-cart" onclick="addToCart(this)">
+                <span class="cart-icon-btn">🛒</span> Adicionar
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="lanches"
+             data-name="Pizza Artesanal"
+             data-price="45.00"
+             data-emoji="🍕">
+          <div class="menu-img-wrap">
+            <img src="./img/pizza-caseira-lucas-alencar.webp" alt="Pizza">
+          </div>
+          <div class="menu-info">
+            <h3>Pizza Artesanal</h3>
+            <p>Pizza recheada com molho de tomate, queijo derretido, tomate cereja e manjericão fresco.</p>
+            <div class="menu-footer">
+              <span class="price">R$ 45,00</span>
+              <button class="btn-add-cart" onclick="addToCart(this)">
+                <span class="cart-icon-btn">🛒</span> Adicionar
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="lanches"
+             data-name="Torrada Especial"
+             data-price="14.00"
+             data-emoji="🍞">
+          <div class="menu-img-wrap">
+            <img src="./img/torrada.jpg" alt="Torrada">
+          </div>
+          <div class="menu-info">
+            <h3>Torrada Especial</h3>
+            <p>Pão artesanal tostado na chapa com manteiga, queijo e presunto. Crocante por fora, macio por dentro.</p>
+            <div class="menu-footer">
+              <span class="price">R$ 14,00</span>
+              <button class="btn-add-cart" onclick="addToCart(this)">
+                <span class="cart-icon-btn">🛒</span> Adicionar
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- BEBIDAS -->
+        <div class="menu-card" data-category="bebidas"
+             data-name="Suco Natural"
+             data-price="10.00"
+             data-emoji="🍊">
+          <div class="menu-img-wrap">
+            <img src="./img/suco.jpg" alt="Suco">
+          </div>
+          <div class="menu-info">
+            <h3>Suco Natural</h3>
+            <p>Suco feito na hora, geladinho do jeito que você gosta. Laranja, maracujá ou limão.</p>
+            <div class="menu-footer">
+              <span class="price">R$ 10,00</span>
+              <button class="btn-add-cart" onclick="addToCart(this)">
+                <span class="cart-icon-btn">🛒</span> Adicionar
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="bebidas"
+             data-name="Refrigerante"
+             data-price="7.00"
+             data-emoji="🥤">
+          <div class="menu-img-wrap">
+            <img src="./img/refri.jpg" alt="Refrigerante">
+          </div>
+          <div class="menu-info">
+            <h3>Refrigerante</h3>
+            <p>Trincado, com gelo e limão. Coca-Cola, Guaraná, Fanta ou Pepsi. Lata ou 600ml.</p>
+            <div class="menu-footer">
+              <span class="price">R$ 7,00</span>
+              <button class="btn-add-cart" onclick="addToCart(this)">
+                <span class="cart-icon-btn">🛒</span> Adicionar
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="bebidas"
+             data-name="Cerveja Gelada"
+             data-price="9.00"
+             data-emoji="🍺">
+          <div class="menu-img-wrap">
+            <img src="./img/cerveja.jpg" alt="Cerveja">
+          </div>
+          <div class="menu-info">
+            <h3>Cerveja Gelada</h3>
+            <p>Gelada no ponto certo. Skol, Brahma, Original ou Heineken. A pedida certa com os amigos.</p>
+            <div class="menu-footer">
+              <span class="price">R$ 9,00</span>
+              <button class="btn-add-cart" onclick="addToCart(this)">
+                <span class="cart-icon-btn">🛒</span> Adicionar
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-icon">🍔</span>
+        <span class="brand-name">Criador Lanches</span>
+        <p>Cachoeirinha, RS — Sempre fresquinho!</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Início</a>
+        <a href="cardapio.html">Cardápio</a>
+        <a href="https://wa.me/5551990110753" target="_blank">WhatsApp</a>
+        <a href="https://github.com/CarlosG2004" target="_blank">Desenvolvedor</a>
+      </div>
+    </div>
+    <p class="footer-copy">© 2025 Criador Lanches. Feito com ❤️ em Cachoeirinha.</p>
+  </footer>
+
+  <!-- WHATSAPP FLUTUANTE -->
+  <a href="https://wa.me/5551990110753" target="_blank" class="wpp-float" title="Fale conosco">
+    <img src="./img/free-whatsapp-logo-icon-4456-thumb.png" alt="WhatsApp">
+  </a>
+
+  <!-- ===================== CARRINHO LATERAL ===================== -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Carrinho de compras">
+    <div class="cart-header">
+      <h2 class="cart-title">🛒 Meu Carrinho</h2>
+      <button class="cart-close" id="cartClose" aria-label="Fechar carrinho">✕</button>
+    </div>
+
+    <div class="cart-body" id="cartBody">
+      <div class="cart-empty" id="cartEmpty">
+        <span class="cart-empty-icon">🛒</span>
+        <p>Seu carrinho está vazio!</p>
+        <small>Adicione produtos do cardápio</small>
+      </div>
+      <ul class="cart-list" id="cartList"></ul>
+    </div>
+
+    <div class="cart-footer" id="cartFooter">
+      <div class="cart-total-row">
+        <span>Total</span>
+        <span class="cart-total-value" id="cartTotal">R$ 0,00</span>
+      </div>
+      <button class="btn-checkout" id="btnCheckout" onclick="sendWhatsApp()">
+        <img src="./img/free-whatsapp-logo-icon-4456-thumb.png" alt="WhatsApp" style="width:22px;height:22px;border-radius:50%;">
+        Pedir pelo WhatsApp
+      </button>
+      <button class="btn-clear-cart" id="btnClearCart" onclick="clearCart()">
+        🗑️ Limpar carrinho
+      </button>
+    </div>
+  </aside>
+  <!-- =========================================================== -->
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-br" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Criador Lanches — Cachoeirinha</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Nunito:wght@400;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-brand">
+      <span class="brand-icon">🍔</span>
+      <span class="brand-name">Criador Lanches</span>
+    </div>
+
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html" class="active">Início</a></li>
+      <li><a href="cardapio.html">Cardápio</a></li>
+      <li><a href="https://github.com/CarlosG2004" target="_blank">Sobre mim</a></li>
+    </ul>
+
+    <button class="theme-toggle" id="themeToggle" title="Alternar tema">
+      <span class="theme-icon">🌙</span>
+    </button>
+  </nav>
+
+
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <p class="hero-tag">📍 Cachoeirinha, RS</p>
+      <h1 class="hero-title">O Melhor <br><span class="highlight">Xis da Região</span></h1>
+      <p class="hero-sub">Sabor autêntico de chapa, qualidade de verdade e fartura que satisfaz. Venha nos visitar ou peça pelo WhatsApp!</p>
+      <div class="hero-btns">
+        <a href="cardapio.html" class="btn btn-primary">Ver Cardápio</a>
+        <a href="https://wa.me/5551990110753" target="_blank" class="btn btn-wpp">
+          <img src="./img/free-whatsapp-logo-icon-4456-thumb.png" alt="WhatsApp"> Pedir Agora
+        </a>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="./img/xis.jpg" alt="Xis Criador" class="hero-food-img">
+    </div>
+  </section>
+
+  
+  <section class="section" id="destaques">
+    <div class="container">
+      <h2 class="section-title">O que te espera aqui</h2>
+      <div class="cards-grid">
+
+        <div class="feature-card">
+          <div class="card-img-wrap">
+            <img src="img/xis.jpg" alt="Xis">
+          </div>
+          <div class="card-body">
+            <h3>Xis de Respeito</h3>
+            <p>Prensado, quentinho e recheado de verdade. A marca registrada da nossa cidade.</p>
+            <a href="cardapio.html" class="card-link">Ver no cardápio →</a>
+          </div>
+        </div>
+
+        <div class="feature-card">
+          <div class="card-img-wrap">
+            <img src="./img/pizza-caseira-lucas-alencar.webp" alt="Pizza">
+          </div>
+          <div class="card-body">
+            <h3>Pizza Artesanal</h3>
+            <p>Recheada, com borda de respeito e ingredientes selecionados com carinho.</p>
+            <a href="cardapio.html" class="card-link">Ver no cardápio →</a>
+          </div>
+        </div>
+
+        <div class="feature-card">
+          <div class="card-img-wrap">
+            <img src="./img/torrada.jpg" alt="Torrada">
+          </div>
+          <div class="card-body">
+            <h3>Torradas Crocantes</h3>
+            <p>Perfeitas para um lanche rápido, com aquele toque especial da casa.</p>
+            <a href="cardapio.html" class="card-link">Ver no cardápio →</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- BEBIDAS BANNER -->
+  <section class="banner-bebidas">
+    <div class="container banner-inner">
+      <div class="banner-text">
+        <h2>Bebidas Geladíssimas 🧊</h2>
+        <p>Sucos naturais, refrigerantes e cerveja gelada no ponto certo para acompanhar seu lanche.</p>
+        <a href="cardapio.html" class="btn btn-primary">Ver bebidas</a>
+      </div>
+      <div class="banner-imgs">
+        <img src="./img/suco.jpg" alt="Suco">
+        <img src="./img/refri.jpg" alt="Refrigerante">
+        <img src="./img/cerveja.jpg" alt="Cerveja">
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-icon">🍔</span>
+        <span class="brand-name">Criador Lanches</span>
+        <p>Cachoeirinha, RS — Sempre fresquinho!</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Início</a>
+        <a href="cardapio.html">Cardápio</a>
+        <a href="https://wa.me/5551990110753" target="_blank">WhatsApp</a>
+        <a href="https://github.com/CarlosG2004" target="_blank">Desenvolvedor</a>
+      </div>
+    </div>
+    <p class="footer-copy">© 2025 Criador Lanches. Feito com ❤️ em Cachoeirinha.</p>
+  </footer>
+
+  <!-- WHATSAPP FLUTUANTE -->
+  <a href="https://wa.me/5551990110753" target="_blank" class="wpp-float" title="Fale conosco">
+    <img src="./img/free-whatsapp-logo-icon-4456-thumb.png" alt="WhatsApp">
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
